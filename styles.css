@@ -8,7 +8,7 @@
   --line-strong: #c9c8c0;
   --body-muted: #65645e;
   --about-bg: #1b1b19;
-  --art-bg: #191918;
+  --art-bg: #141413;
   --mono: "DM Mono", "Courier New", monospace;
   --sans: "DM Sans", Arial, sans-serif;
 }
@@ -122,8 +122,11 @@ button { font: inherit; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  opacity: .14;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+  background-image: radial-gradient(circle, rgb(255 255 255 / 16%) 1.1px, transparent 1.4px);
+  background-size: 24px 24px;
+  background-position: center;
+  -webkit-mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 35%, transparent 100%);
 }
 
 
@@ -158,15 +161,6 @@ button { font: inherit; }
   background: radial-gradient(circle at 34% 28%, color-mix(in srgb, var(--accent) 55%, white) 0, var(--accent) 34%, color-mix(in srgb, var(--accent) 60%, black) 70%, color-mix(in srgb, var(--accent) 22%, black) 100%);
   box-shadow: 16px 21px 45px rgb(0 0 0 / 35%);
   animation: float 5s ease-in-out infinite;
-}
-.hero-art__shape--line {
-  width: 120px;
-  height: 1px;
-  left: 5%;
-  bottom: 8%;
-  background: #d2d0c8;
-  transform: rotate(-51deg);
-  transform-origin: left;
 }
 /* « SI » + la boule qui fait le O */
 .hero-art__word {
@@ -481,7 +475,6 @@ body { transition: background-color 320ms ease, color 320ms ease; }
 /* Visuel d'accueil qui suit le pointeur */
 .hero-art__shape--ring { translate: calc(var(--mx, 0) * -10px) calc(var(--my, 0) * -8px); }
 .hero-art__shape--orb { translate: calc(var(--mx, 0) * 22px) calc(var(--my, 0) * 16px); }
-.hero-art__shape--line { translate: calc(var(--mx, 0) * 8px) calc(var(--my, 0) * 6px); }
 
 /* =====================================================================
    Projet phare : MalAware (reprend la charte du site)
