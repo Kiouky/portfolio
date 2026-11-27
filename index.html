@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="fr" data-theme="auto" data-accent="rouge" data-motion="full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio d’Alexis Tikhomiroff, étudiant en BTS SIO option SISR — systèmes, réseaux, cybersécurité et support informatique."
+    />
+    <meta name="theme-color" content="#f5f4f0" />
+    <title>Alexis Tikhomiroff — Portfolio BTS SIO SISR</title>
+    <script>
+      // Applique les réglages enregistrés avant l'affichage, pour éviter un flash de couleurs.
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem("portfolio-prefs") || "{}");
+          var d = document.documentElement;
+          if (p.theme) d.dataset.theme = p.theme;
+          if (p.accent) d.dataset.accent = p.accent;
+          if (p.motion) d.dataset.motion = p.motion;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#accueil" aria-label="Alexis Tikhomiroff, accueil">
+        SIO<span class="wordmark__dot">.</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#malaware">MalAware</a>
+        <a href="#projets">Projets</a>
+        <a href="#apropos">À propos</a>
+        <a class="nav-contact" href="#contact">
+          Me contacter <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button class="customize-toggle" type="button" aria-expanded="false" aria-controls="customize-panel">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h8M15 6h2M3 14h2M9 14h8" /><circle cx="13" cy="6" r="2" /><circle cx="7" cy="14" r="2" /></svg>
+          <span class="customize-toggle__label">Personnaliser</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <div class="customize-panel" id="customize-panel" role="dialog" aria-label="Personnaliser l’affichage" hidden>
+        <div class="customize-panel__head">
+          <p class="eyebrow">Affichage</p>
+          <button class="customize-panel__close" type="button" aria-label="Fermer le panneau">×</button>
+        </div>
+
+        <fieldset class="pref">
+          <legend>Thème</legend>
+          <div class="segmented">
+            <label><input type="radio" name="theme" value="light" /><span>Clair</span></label>
+            <label><input type="radio" name="theme" value="dark" /><span>Sombre</span></label>
+            <label><input type="radio" name="theme" value="auto" /><span>Système</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="pref">
+          <legend>Couleur d’accent</legend>
+          <div class="swatches">
+            <label class="swatch" style="--sw: #d72e28"><input type="radio" name="accent" value="rouge" /><span class="sr-only">Rouge</span></label>
+            <label class="swatch" style="--sw: #0b8c9c"><input type="radio" name="accent" value="cyan" /><span class="sr-only">Cyan</span></label>
+            <label class="swatch" style="--sw: #5a5fd8"><input type="radio" name="accent" value="violet" /><span class="sr-only">Violet</span></label>
+            <label class="swatch" style="--sw: #2c8553"><input type="radio" name="accent" value="vert" /><span class="sr-only">Vert</span></label>
+            <label class="swatch" style="--sw: #d25a14"><input type="radio" name="accent" value="orange" /><span class="sr-only">Orange</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="pref">
+          <legend>Animations</legend>
+          <div class="segmented">
+            <label><input type="radio" name="motion" value="full" /><span>Activées</span></label>
+            <label><input type="radio" name="motion" value="reduce" /><span>Réduites</span></label>
+          </div>
+        </fieldset>
+
+        <button class="pref-reset" type="button">Réinitialiser l’affichage</button>
+        <p class="pref-note">Vos choix restent enregistrés dans ce navigateur. Astuce : le terminal de la section « À propos » accepte aussi <code>theme</code> et <code>accent</code>.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="accueil">
+        <div class="hero__copy">
+          <p class="eyebrow reveal"><span class="status-dot"></span> Ouvert aux stages et à l’alternance</p>
+          <h1 class="hero__title reveal">
+            Alexis<br />
+            <span class="title-accent">Tikhomiroff<span class="title-period">.</span></span>
+          </h1>
+          <div class="hero__bottom reveal">
+            <p>Étudiant en BTS SIO, option SISR.<br />Mes projets en systèmes, réseaux,<br />cybersécurité et support informatique.</p>
+            <a class="round-link" href="#malaware" aria-label="Découvrir les projets">
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="hero-art__shape hero-art__shape--ring"></div>
+          <div class="hero-art__shape hero-art__shape--line"></div>
+          <div class="hero-art__word"><span>SI</span><span class="hero-art__slot"></span></div>
+          <div class="hero-art__shape hero-art__shape--orb"></div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Domaines informatiques">
+        <div class="ticker__track">
+          <span>SYSTÈMES <i>✳</i> RÉSEAUX <i>✳</i> CYBERSÉCURITÉ <i>✳</i> SUPPORT UTILISATEUR <i>✳</i> DÉVELOPPEMENT WEB <i>✳</i>&nbsp;</span>
+          <span aria-hidden="true">SYSTÈMES <i>✳</i> RÉSEAUX <i>✳</i> CYBERSÉCURITÉ <i>✳</i> SUPPORT UTILISATEUR <i>✳</i> DÉVELOPPEMENT WEB <i>✳</i>&nbsp;</span>
+        </div>
+      </section>
+
+      <!-- Projet phare : MalAware -->
+      <section class="feature" id="malaware">
+        <div class="feature__inner section-shell">
+          <div class="feature__copy reveal">
+            <p class="eyebrow feature__eyebrow">Projet de groupe</p>
+            <h2 class="feature__title">
+              <svg class="feature__logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5l10.5 4v7.8c0 6.6-4.4 11.3-10.5 13.2C9.9 26.6 5.5 21.9 5.5 15.3V7.5z" /><path class="feature__logo-bar" d="M10.5 15.5h11" /></svg>
+              MalAware
+            </h2>
+            <p class="feature__lead">
+              Un site de prévention qui fait vivre trois attaques de l’intérieur — un trojan, un keylogger et un
+              ransomware — sans aucun risque. On joue la victime, on voit ce que voit l’attaquant, puis une fiche
+              explique les bons réflexes.
+            </p>
+            <dl class="feature__facts">
+              <div><dt>Format</dt><dd>Projet de groupe · 3 personnes</dd></div>
+              <div><dt>Technos</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Contenu</dt><dd>3 fiches · 3 démos interactives</dd></div>
+              <div><dt>Éthique</dt><dd>100 % simulé, aucune donnée collectée</dd></div>
+            </dl>
+            <div class="feature__actions">
+              <a class="btn btn--cyan" href="https://kiouky.github.io/Malaware/" target="_blank" rel="noopener">
+                Voir le site <span aria-hidden="true">↗</span>
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/Kiouky/Malaware" target="_blank" rel="noopener">
+                Code sur GitHub <span aria-hidden="true">↗</span>
+              </a>
+              <button class="btn btn--ghost" type="button" data-open-project="malaware">Détails du projet</button>
+            </div>
+          </div>
+
+          <div class="mw-window reveal" aria-label="Aperçu interactif de MalAware">
+            <div class="mw-window__bar" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <p class="mw-window__url">malaware / <b data-mw-url>trojan-demo</b></p>
+            </div>
+            <div class="mw-window__body">
+              <div class="mw-tabs" role="tablist" aria-label="Simulations MalAware">
+                <button role="tab" type="button" aria-selected="true" data-mw-tab="trojan">01 · Trojan</button>
+                <button role="tab" type="button" aria-selected="false" data-mw-tab="keylogger" tabindex="-1">02 · Keylogger</button>
+                <button role="tab" type="button" aria-selected="false" data-mw-tab="ransomware" tabindex="-1">03 · Ransomware</button>
+              </div>
+              <div class="mw-panel" role="tabpanel">
+                <p class="mw-panel__family" data-mw-family>Accès à distance</p>
+                <h3 class="mw-panel__title" data-mw-title>Trojan</h3>
+                <p class="mw-panel__desc" data-mw-desc>Un faux programme utile qui ouvre en secret une porte à l’attaquant.</p>
+
+                <div class="mw-controls">
+                  <label class="mw-switch">
+                    <input type="checkbox" data-mw-setting />
+                    <span class="mw-switch__track" aria-hidden="true"></span>
+                    <span data-mw-setting-label>Antivirus à jour</span>
+                  </label>
+                  <div class="mw-buttons">
+                    <button class="mw-btn" type="button" data-mw-run>Lancer la démo</button>
+                    <button class="mw-btn mw-btn--ghost" type="button" data-mw-reset>Réinitialiser</button>
+                  </div>
+                </div>
+
+                <ol class="mw-log" data-mw-log aria-live="polite">
+                  <li class="mw-log__idle">Choisissez un réglage puis lancez la démo.</li>
+                </ol>
+              </div>
+              <p class="mw-warn">Simulation pédagogique : rien n’est exécuté sur votre machine.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section-shell" id="projets">
+        <div class="section-heading reveal">
+          <h2>Projets</h2>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+          <button type="button" aria-pressed="true" data-filter="tous">Tous <span data-count="tous"></span></button>
+          <button type="button" aria-pressed="false" data-filter="infra">Infrastructure <span data-count="infra"></span></button>
+          <button type="button" aria-pressed="false" data-filter="cyber">Cybersécurité <span data-count="cyber"></span></button>
+          <button type="button" aria-pressed="false" data-filter="web">Web <span data-count="web"></span></button>
+          <button type="button" aria-pressed="false" data-filter="support">Support <span data-count="support"></span></button>
+          <button type="button" aria-pressed="false" data-filter="veille">Veille <span data-count="veille"></span></button>
+        </div>
+
+        <div class="project-grid">
+          <a class="project-card project-card--wide reveal" href="#projets" data-project="windows" data-tags="infra">
+            <div class="project-visual visual-infra">
+              <div class="infra-rack" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="infra-title">Active<br />Directory</span>
+            </div>
+            <div class="project-card__meta">
+              <div><h3>Administration Windows</h3><p>Lab Active Directory : domaine, utilisateurs, groupes et stratégies.</p></div>
+              <span class="project-type">WINDOWS SERVER · AD DS</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="#projets" data-project="malaware" data-tags="cyber web">
+            <div class="project-visual visual-malaware">
+              <svg class="malaware-shield" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5l10.5 4v7.8c0 6.6-4.4 11.3-10.5 13.2C9.9 26.6 5.5 21.9 5.5 15.3V7.5z" /><path d="M10.5 15.5h11" /></svg>
+              <span class="malaware-title">MalAware</span>
+            </div>
+            <div class="project-card__meta">
+              <div><h3>MalAware</h3><p>Site de prévention : trois simulations de malwares, sans risque.</p></div>
+              <span class="project-type">HTML · CSS · JS</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="#projets" data-project="reseau" data-tags="infra">
+            <div class="project-visual visual-network">
+              <div class="network-map" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
+              <span class="network-title">TCP/IP<br />et VLAN</span>
+            </div>
+            <div class="project-card__meta">
+              <div><h3>Réseau local</h3><p>Adressage IP, segmentation et configuration des équipements.</p></div>
+              <span class="project-type">TCP/IP · VLAN</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="#projets" data-project="support" data-tags="support">
+            <div class="project-visual visual-support">
+              <div class="support-window" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+              <span class="support-title">Support<br />utilisateur</span>
+            </div>
+            <div class="project-card__meta">
+              <div><h3>Assistance utilisateur</h3><p>Diagnostic d’incidents, résolution et procédures.</p></div>
+              <span class="project-type">SUPPORT · DOCUMENTATION</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="#projets" data-project="veille" data-tags="veille">
+            <div class="project-visual visual-veille">
+              <div class="veille-feed" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="veille-title">Veille<br /><em>technologique</em></span>
+            </div>
+            <div class="project-card__meta">
+              <div><h3>Algorithmes des réseaux sociaux</h3><p>Comment ils façonnent nos centres d’intérêt.</p></div>
+              <span class="project-type">VEILLE · PRÉSENTATION</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+        <p class="filters__empty" hidden>Aucun projet dans cette catégorie pour l’instant.</p>
+      </section>
+
+      <section class="about" id="apropos">
+        <div class="about__inner section-shell">
+          <div class="about__content reveal">
+            <h2>À propos</h2>
+            <div class="about__details">
+              <p>Je m’appelle Alexis Tikhomiroff, je suis étudiant en BTS Services Informatiques aux Organisations, option Solutions d’Infrastructure, Systèmes et Réseaux (SISR).</p>
+              <p>Je m’intéresse à l’administration des systèmes, à la mise en place de réseaux, à la cybersécurité et à la qualité du support apporté aux utilisateurs.</p>
+              <a class="text-link text-link--light" href="#contact">Échanger avec moi <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="terminal reveal">
+            <div class="terminal__bar">
+              <span></span><span></span><span></span>
+              <p>visiteur@portfolio : ~</p>
+            </div>
+            <div class="terminal__screen" data-term-screen>
+              <ol class="terminal__out" data-term-out aria-live="polite">
+                <li>Bienvenue. Tapez <b>aide</b> pour la liste des commandes.</li>
+              </ol>
+              <form class="terminal__form" data-term-form autocomplete="off">
+                <label class="terminal__prompt" for="term-input">visiteur@portfolio:~$</label>
+                <input id="term-input" class="terminal__input" type="text" spellcheck="false" autocapitalize="off" data-term-input />
+              </form>
+            </div>
+            <div class="terminal__chips" aria-label="Commandes rapides">
+              <button type="button" data-cmd="whoami">whoami</button>
+              <button type="button" data-cmd="competences">competences</button>
+              <button type="button" data-cmd="projets">projets</button>
+              <button type="button" data-cmd="theme sombre">theme sombre</button>
+              <button type="button" data-cmd="accent violet">accent violet</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="contact section-shell" id="contact">
+        <h2 class="contact__title reveal">Contact</h2>
+        <div class="contact__bottom reveal">
+          <div class="contact__links">
+            <a class="contact__email" href="mailto:alexistikhomiroff@gmail.com" data-email="alexistikhomiroff@gmail.com">Me contacter <span aria-hidden="true">↗</span></a>
+            <button class="copy-btn" type="button" data-copy-email>Copier l’adresse</button>
+            <span class="copy-feedback" aria-live="polite" data-copy-feedback></span>
+          </div>
+          <p>Je recherche un stage ou une alternance<br />en systèmes et réseaux.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#accueil">SIO<span class="wordmark__dot">.</span></a>
+      <p>© <span data-year>2026</span> Alexis Tikhomiroff — BTS SIO, option SISR.</p>
+      <a href="#accueil" class="back-top">Retour en haut ↑</a>
+    </footer>
+
+    <dialog class="project-dialog" aria-labelledby="dialog-title">
+      <div class="project-dialog__head" data-dialog-head>
+        <p class="eyebrow" data-dialog-kicker></p>
+        <button class="project-dialog__close" type="button" aria-label="Fermer" data-dialog-close>×</button>
+      </div>
+      <div class="project-dialog__body">
+        <h2 id="dialog-title" data-dialog-title></h2>
+        <p class="project-dialog__lead" data-dialog-lead></p>
+        <div class="project-dialog__cols">
+          <div>
+            <h3>Ce que j’ai fait</h3>
+            <ul data-dialog-done></ul>
+          </div>
+          <div>
+            <h3>Compétences mobilisées</h3>
+            <ul class="tag-list" data-dialog-skills></ul>
+          </div>
+        </div>
+        <div class="project-dialog__links" data-dialog-links></div>
+      </div>
+    </dialog>
+  </body>
+</html>
