@@ -42,19 +42,6 @@ const PROJECTS = {
       { label: "Voir l’aperçu interactif", href: "#malaware", internal: true },
     ],
   },
-  reseau: {
-    kicker: "Lab réseau · Architecture",
-    title: "Réseau local",
-    lead: "Conception et configuration d’un réseau local segmenté : plan d’adressage, séparation des services et vérification de la connectivité.",
-    done: [
-      "Élaboration d’un plan d’adressage IP",
-      "Segmentation du réseau en VLAN",
-      "Configuration des équipements (commutateurs, routage entre VLAN)",
-      "Tests de connectivité et diagnostic",
-    ],
-    skills: ["TCP/IP", "VLAN", "Routage", "Diagnostic réseau"],
-    links: [],
-  },
   support: {
     kicker: "Services informatiques · Support",
     title: "Assistance utilisateur",
@@ -127,7 +114,7 @@ mainNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", (
    Personnalisation : thème, accent, animations
 ------------------------------------------------------------------ */
 const PREFS_KEY = "portfolio-prefs";
-const DEFAULT_PREFS = { theme: "auto", accent: "rouge", motion: "full" };
+const DEFAULT_PREFS = { theme: "dark", accent: "rouge", motion: "full" };
 const ACCENTS = ["rouge", "cyan", "violet", "vert", "orange"];
 const panel = document.getElementById("customize-panel");
 const panelToggle = document.querySelector(".customize-toggle");
