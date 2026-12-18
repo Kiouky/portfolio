@@ -671,35 +671,3 @@ html[data-motion="reduce"] .hero-art > * { translate: none; }
 }
 .hero-art.is-grabbing .hero-art__shape--orb { cursor: grabbing; box-shadow: 22px 30px 55px rgb(0 0 0 / 42%); }
 .hero-art.is-grabbing { cursor: grabbing; }
-
-/* =====================================================================
-   Veille technologique
-   ===================================================================== */
-.veille { padding-block: 134px 145px; border-top: 1px solid var(--line); }
-.veille h3 { margin: 0 0 18px; font-size: 22px; font-weight: 500; line-height: 1.3; letter-spacing: -.03em; }
-.veille__intro { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; padding-bottom: 64px; }
-.veille__subject p { margin: 0; font-size: 19px; line-height: 1.65; }
-.veille__sources { margin: 0; padding: 0; list-style: none; }
-.veille__sources li { padding: 15px 0; border-top: 1px solid var(--line); color: var(--body-muted); font-size: 16px; line-height: 1.6; }
-.veille__sources b { color: var(--ink); font-weight: 600; }
-.veille__group { display: grid; grid-template-columns: minmax(180px, 1fr) 2.4fr; gap: 40px; padding-block: 48px; border-top: 1px solid var(--line); }
-.veille__news { margin: 0; padding: 0; list-style: none; display: grid; gap: 40px; }
-.veille__news time { color: var(--accent); font: 14px var(--mono); }
-.veille__news h4 { margin: 6px 0 10px; font-size: 21px; font-weight: 500; line-height: 1.3; letter-spacing: -.03em; }
-.veille__news p { margin: 0 0 12px; max-width: 760px; color: var(--body-muted); font-size: 16px; line-height: 1.7; }
-.veille__news p:last-child { margin-bottom: 0; }
-.veille__news .veille__analysis { padding-left: 16px; border-left: 2px solid var(--accent); color: var(--ink); }
-.veille__news .veille__source { color: var(--muted); font-size: 14px; }
-div.veille__news { gap: 0; }
-
-@media (max-width: 900px) {
-  .veille { padding-block: 100px 110px; }
-  .veille__group { grid-template-columns: 1fr; gap: 8px; }
-}
-@media (max-width: 640px) {
-  .veille { padding-block: 83px 90px; }
-  .veille__intro { grid-template-columns: 1fr; gap: 40px; padding-bottom: 44px; }
-  .veille__subject p { font-size: 17px; }
-  .veille__group { padding-block: 38px; }
-  .veille__news { gap: 32px; }
-}
