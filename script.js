@@ -56,17 +56,17 @@ const PROJECTS = {
     links: [],
   },
   veille: {
-    kicker: "Veille technologique · Présentation orale",
+    kicker: "Veille technologique · Présentation orale · Synthèse",
     title: "Les algorithmes des réseaux sociaux",
-    lead: "Comment les algorithmes des réseaux sociaux influencent-ils nos centres d’intérêt ? Une veille sur ce qu’ils analysent, ce qu’ils nous apportent et les risques qu’ils posent.",
+    lead: "Comment les algorithmes des réseaux sociaux influencent-ils nos centres d’intérêt ? Une présentation orale sur leur fonctionnement, puis une synthèse de l’actualité 2026 du sujet : technique, régulation et société.",
     done: [
-      "Ce que l’algorithme observe : vues, likes, partages, comptes suivis, temps passé",
-      "Ses avantages : gain de temps, expérience personnalisée, découvertes",
-      "Ses risques : chambre d’écho, influence sur nos habitudes, désinformation",
-      "Préparation et présentation orale du sujet",
+      "Présentation orale : ce que l’algorithme observe, ses avantages et ses risques (chambre d’écho, influence sur nos habitudes, désinformation)",
+      "Suivi de l’actualité avec les réseaux sociaux (comptes d’actualité numérique), Feedly et Google Alertes",
+      "Synthèse de sept actualités de 2026, classées en technique, régulation et société, avec leurs sources",
+      "Analyse personnelle de chaque actualité et points à suivre",
     ],
     skills: ["Veille", "Esprit critique", "Synthèse", "Prise de parole"],
-    links: [],
+    links: [{ label: "Voir ma veille", href: "#veille", internal: true }],
   },
 };
 
