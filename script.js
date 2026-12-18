@@ -128,7 +128,7 @@ mainNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", (
    Personnalisation : thème, accent, animations
 ------------------------------------------------------------------ */
 const PREFS_KEY = "portfolio-prefs";
-const DEFAULT_PREFS = { theme: "dark", accent: "rouge", motion: "full" };
+const DEFAULT_PREFS = { theme: "dark", accent: "vert", motion: "full" };
 const ACCENTS = ["rouge", "cyan", "violet", "vert", "orange"];
 const panel = document.getElementById("customize-panel");
 const panelToggle = document.querySelector(".customize-toggle");
