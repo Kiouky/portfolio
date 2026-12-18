@@ -55,6 +55,19 @@ const PROJECTS = {
     skills: ["Support", "Diagnostic", "Communication", "Documentation"],
     links: [],
   },
+  tickets: {
+    kicker: "Support · Expérience professionnelle",
+    title: "Gestion de tickets",
+    lead: "J’ai déjà géré des tickets d’utilisateurs dans un cadre professionnel, de l’ouverture de la demande à sa clôture, avec un suivi clair pour l’utilisateur.",
+    done: [
+      "Réception et prise en charge des tickets des utilisateurs",
+      "Qualification de chaque demande et choix de sa priorité",
+      "Résolution, ou transmission au bon interlocuteur",
+      "Suivi et échanges avec l’utilisateur jusqu’à la clôture du ticket",
+    ],
+    skills: ["Gestion de tickets", "Support", "Priorisation", "Communication"],
+    links: [],
+  },
   veille: {
     kicker: "Veille technologique",
     title: "Comment je m’informe",
@@ -709,7 +722,7 @@ const COMMANDS = {
     "Systèmes   Windows Server · Active Directory · DNS · GPO",
     "Réseaux    TCP/IP · VLAN · routage · diagnostic",
     "Sécurité   sensibilisation · bonnes pratiques",
-    "Support    diagnostic · résolution · documentation",
+    "Support    tickets · diagnostic · résolution · documentation",
     "Web        HTML · CSS · JavaScript · Git",
   ],
   projets: () => Object.entries(PROJECTS).map(([key, p]) => `  ${key.padEnd(10)} ${p.title}`).concat("Tapez « projet <nom> » pour ouvrir le détail."),

@@ -556,6 +556,16 @@ body { transition: background-color 320ms ease, color 320ms ease; }
 .malaware-title { position: absolute; left: 23px; bottom: 24px; font-size: clamp(38px, 4.4vw, 56px); line-height: .9; letter-spacing: -.07em; font-weight: 500; }
 .malaware-title span { color: #18c8d8; }
 
+.visual-tickets { background: #dbe2df; color: #26302c; }
+.ticket-list { position: absolute; right: 10%; top: 16%; width: min(48%, 260px); display: grid; gap: 10px; transition: transform 450ms cubic-bezier(.2, .8, .2, 1); }
+.ticket-list span { display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 14px; background: #f1f4f2; border: 1px solid #bcc8c2; box-shadow: 12px 14px 30px rgb(38 48 44 / 10%); }
+.ticket-list span::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #8c9d82; }
+.ticket-list span::after { content: ""; flex: 1; height: 6px; background: #d3dcd7; }
+.ticket-list span:first-child::before { background: var(--accent); }
+.ticket-list span:nth-child(2)::before { background: #c5a45e; }
+.project-card:hover .ticket-list { transform: translateY(-3%) rotate(-1deg); }
+.tickets-title { position: absolute; left: 10%; bottom: 22px; font-size: clamp(36px, 4.4vw, 56px); line-height: .92; letter-spacing: -.075em; }
+.tickets-title em { font-family: Georgia, serif; font-weight: 400; }
 .visual-veille { background: #e3e0ea; color: #2b2834; }
 .veille-feed { position: absolute; right: 13%; top: 50%; width: 132px; height: 230px; padding: 12px 10px; display: flex; flex-direction: column; gap: 9px; background: #f4f2f7; border: 1px solid #c6c0d3; border-radius: 16px; box-shadow: 18px 22px 40px rgb(43 40 52 / 14%); transform: translateY(-50%); transition: transform 450ms cubic-bezier(.2, .8, .2, 1); }
 .veille-feed span { flex: 1; border-radius: 6px; background: #d9d4e3; }
@@ -640,6 +650,8 @@ body { transition: background-color 320ms ease, color 320ms ease; }
   .malaware-shield { width: 90px; height: 90px; right: 10%; }
   .veille-feed { width: 30%; height: 56%; right: 9%; }
   .veille-title { left: 8%; }
+  .ticket-list { right: 8%; width: 52%; }
+  .tickets-title { left: 8%; }
   .terminal { margin-top: 52px; }
   .terminal__screen { height: 240px; padding: 14px; font-size: 13px; }
   .terminal__prompt { font-size: 12px; }
