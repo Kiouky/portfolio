@@ -182,7 +182,7 @@ button { font: inherit; }
 }
 
 .ticker { overflow: hidden; color: white; background: var(--accent); }
-.ticker__track { width: max-content; display: flex; animation: marquee 26s linear infinite; }
+.ticker__track { width: max-content; display: flex; animation: marquee 78s linear infinite; }
 .ticker__track span { padding: 18px 0; font: 13px var(--mono); letter-spacing: .12em; white-space: nowrap; }
 .ticker__track i { padding-inline: 27px; font-style: normal; color: rgb(255 255 255 / 62%); }
 .ticker:hover .ticker__track { animation-play-state: paused; }
