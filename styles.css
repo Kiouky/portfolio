@@ -201,9 +201,9 @@ button { font: inherit; }
 .visual-infra { background: #d9ddd9; color: #242a26; }
 .infra-rack {
   position: absolute;
-  left: 24%;
+  left: 12%;
   top: 50%;
-  width: 145px;
+  width: min(145px, 30%);
   height: 236px;
   display: flex;
   flex-direction: column;
@@ -217,7 +217,7 @@ button { font: inherit; }
 .infra-rack span { height: 42px; border: 1px solid #59615c; background: linear-gradient(90deg, #343a37 0 75%, #222725 75%); }
 .infra-rack span::after { content: ""; display: block; width: 5px; height: 5px; margin: 8px; border-radius: 50%; background: var(--accent); box-shadow: 12px 0 #848a84; }
 .project-card:hover .infra-rack { transform: translateY(-48%) rotate(-1deg); }
-.infra-title { position: absolute; top: 35%; right: 13%; font: italic clamp(30px, 4vw, 52px)/1.02 Georgia, serif; }
+.infra-title { position: absolute; top: 35%; right: 8%; font: italic clamp(30px, 4vw, 52px)/1.02 Georgia, serif; }
 
 
 .visual-support { background: #e6dfd5; color: #302d29; }
@@ -632,6 +632,8 @@ body { transition: background-color 320ms ease, color 320ms ease; }
 @media (max-width: 900px) {
   .feature__inner { grid-template-columns: 1fr; gap: 56px; padding-block: 96px 100px; }
   .project-dialog__cols { grid-template-columns: 1fr; gap: 26px; }
+  .veille-feed { width: 26%; right: 8%; }
+  .veille-title { font-size: 30px; }
 }
 
 @media (max-width: 640px) {
@@ -649,7 +651,7 @@ body { transition: background-color 320ms ease, color 320ms ease; }
   .project-grid.is-filtered .project-card--wide .project-visual { height: 100vw; max-height: 410px; min-height: 310px; }
   .malaware-shield { width: 90px; height: 90px; right: 10%; }
   .veille-feed { width: 30%; height: 56%; right: 9%; }
-  .veille-title { left: 8%; }
+  .veille-title { left: 8%; font-size: 36px; }
   .ticket-list { right: 8%; width: 52%; }
   .tickets-title { left: 8%; }
   .terminal { margin-top: 52px; }
